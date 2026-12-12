@@ -1,0 +1,136 @@
+*평가:gov 38문항 (이미 0) → /Volumes/데이터/project/AgenticRAG/eval/runs/q4p2gov_1212.jsonl
+{"run_id": "r_20261212_010449_70278a387774", "kind": "eval", "status": "ok", "total_ms": 14487}
+	[1/38] G101 single doc@10=1 근거=1.0 거절=False 14.5초 (경과 0.2분)
+{"run_id": "r_20261212_010503_c8b219653966", "kind": "eval", "status": "ok", "total_ms": 18274}
+	[2/38] G102 single doc@10=1 근거=1.0 거절=False 18.3초 (경과 0.5분)
+{"run_id": "r_20261212_010521_bfb3eb6cda9c", "kind": "eval", "status": "ok", "total_ms": 17005}
+	[3/38] G103 single doc@10=1 근거=1.0 거절=False 17.0초 (경과 0.8분)
+{"run_id": "r_20261212_010538_2abb09c65733", "kind": "eval", "status": "ok", "total_ms": 12085}
+	[4/38] G104 single doc@10=1 근거=1.0 거절=False 12.1초 (경과 1.0분)
+{"run_id": "r_20261212_010551_e19a118829a3", "kind": "eval", "status": "ok", "total_ms": 50909}
+	[5/38] G105 multi doc@10=1 근거=0.0 거절=False 50.9초 (경과 1.9분)
+{"run_id": "r_20261212_010641_26815ba81610", "kind": "eval", "status": "ok", "total_ms": 46511}
+	[6/38] G106 multi doc@10=1 근거=1.0 거절=False 46.5초 (경과 2.7분)
+{"run_id": "r_20261212_010728_dc6c74cf9465", "kind": "eval", "status": "ok", "total_ms": 17563}
+	[7/38] G107 reasoning doc@10=1 근거=1.0 거절=False 17.6초 (경과 2.9분)
+{"run_id": "r_20261212_010746_ea964af30b5c", "kind": "eval", "status": "ok", "total_ms": 32351}
+	[8/38] G108 reasoning doc@10=1 근거=1.0 거절=False 32.4초 (경과 3.5분)
+{"run_id": "r_20261212_010818_dcc3341355f9", "kind": "eval", "status": "ok", "total_ms": 39115}
+	[9/38] G109 reasoning doc@10=1 근거=0.5 거절=False 39.1초 (경과 4.1분)
+{"run_id": "r_20261212_010857_6099381be653", "kind": "eval", "status": "ok", "total_ms": 15925}
+	[10/38] G110 unanswerable doc@10=None 근거=None 거절=True 15.9초 (경과 4.4분)
+{"run_id": "r_20261212_010913_e781f6f64415", "kind": "eval", "status": "ok", "total_ms": 14916}
+	[11/38] G201 single doc@10=1 근거=1.0 거절=False 14.9초 (경과 4.7분)
+{"run_id": "r_20261212_010928_1a793d070d50", "kind": "eval", "status": "ok", "total_ms": 22450}
+	[12/38] G202 single doc@10=1 근거=0.5 거절=False 22.5초 (경과 5.0분)
+{"run_id": "r_20261212_010950_d3f2d076c6ca", "kind": "eval", "status": "ok", "total_ms": 27908}
+	[13/38] G203 single doc@10=1 근거=0.0 거절=False 27.9초 (경과 5.5분)
+{"run_id": "r_20261212_011018_3faf7e138da6", "kind": "eval", "status": "ok", "total_ms": 34493}
+	[14/38] G204 multi doc@10=1 근거=0.0 거절=False 34.5초 (경과 6.1분)
+{"run_id": "r_20261212_011053_e155602db4f6", "kind": "eval", "status": "ok", "total_ms": 30216}
+	[15/38] G205 multi doc@10=1 근거=0.0 거절=False 30.2초 (경과 6.6분)
+{"run_id": "r_20261212_011123_85bfe5a11bf5", "kind": "eval", "status": "ok", "total_ms": 29182}
+	[16/38] G206 reasoning doc@10=1 근거=0.0 거절=False 29.2초 (경과 7.1분)
+{"run_id": "r_20261212_011152_27d119cf126c", "kind": "eval", "status": "ok", "total_ms": 33906}
+	[17/38] G207 reasoning doc@10=1 근거=0.0 거절=False 33.9초 (경과 7.6분)
+{"run_id": "r_20261212_011226_ace86031e814", "kind": "eval", "status": "ok", "total_ms": 11042}
+	[18/38] G208 reasoning doc@10=1 근거=0.0 거절=False 11.0초 (경과 7.8분)
+{"run_id": "r_20261212_011237_bb6241755acd", "kind": "eval", "status": "ok", "total_ms": 16634}
+	[19/38] G209 unanswerable doc@10=None 근거=None 거절=True 16.6초 (경과 8.1분)
+{"run_id": "r_20261212_011254_d194f92c1bcb", "kind": "eval", "status": "ok", "total_ms": 24732}
+	[20/38] G301 single doc@10=1 근거=1.0 거절=False 24.7초 (경과 8.5분)
+[error]JevHttpDecider._post=>/v1/decide/batch 1번째 실패:RemoteProtocolError: Server disconnected without sending a response.
+{"run_id": "r_20261212_011318_b479c3c04cf6", "kind": "eval", "status": "ok", "total_ms": 31023}
+	[21/38] G302 single doc@10=1 근거=0.0 거절=False 31.0초 (경과 9.0분)
+{"run_id": "r_20261212_011350_87a59ae7f5c0", "kind": "eval", "status": "ok", "total_ms": 39640}
+	[22/38] G303 single doc@10=1 근거=0.3333333333333333 거절=False 39.6초 (경과 9.7분)
+{"run_id": "r_20261212_011429_788af63daee9", "kind": "eval", "status": "ok", "total_ms": 31817}
+	[23/38] G304 multi doc@10=1 근거=0.5 거절=False 31.8초 (경과 10.2분)
+{"run_id": "r_20261212_011501_ee767afdc5dd", "kind": "eval", "status": "ok", "total_ms": 31852}
+	[24/38] G305 multi doc@10=1 근거=0.0 거절=False 31.9초 (경과 10.7분)
+{"run_id": "r_20261212_011533_97b8fa5c3611", "kind": "eval", "status": "ok", "total_ms": 35532}
+	[25/38] G306 reasoning doc@10=1 근거=0.5 거절=False 35.5초 (경과 11.3분)
+{"run_id": "r_20261212_011608_1a8b50f9ceb4", "kind": "eval", "status": "ok", "total_ms": 32461}
+	[26/38] G307 reasoning doc@10=1 근거=0.25 거절=False 32.5초 (경과 11.9분)
+{"run_id": "r_20261212_011641_f9c02a799fd4", "kind": "eval", "status": "ok", "total_ms": 37168}
+	[27/38] G308 reasoning doc@10=1 근거=0.3333333333333333 거절=False 37.2초 (경과 12.5분)
+{"run_id": "r_20261212_011718_e48dea4adbc1", "kind": "eval", "status": "ok", "total_ms": 5798}
+	[28/38] G309 unanswerable doc@10=None 근거=None 거절=True 5.8초 (경과 12.6분)
+{"run_id": "r_20261212_011724_a888fe996d9a", "kind": "eval", "status": "ok", "total_ms": 40893}
+	[29/38] G401 single doc@10=1 근거=1.0 거절=False 40.9초 (경과 13.3분)
+{"run_id": "r_20261212_011805_0629ef259988", "kind": "eval", "status": "ok", "total_ms": 42902}
+	[30/38] G402 single doc@10=1 근거=1.0 거절=False 42.9초 (경과 14.0분)
+{"run_id": "r_20261212_011848_07631fda5ab3", "kind": "eval", "status": "ok", "total_ms": 38822}
+	[31/38] G403 single doc@10=1 근거=0.0 거절=False 38.8초 (경과 14.6분)
+{"run_id": "r_20261212_011926_1bbdd84f688f", "kind": "eval", "status": "ok", "total_ms": 24452}
+	[32/38] G404 single doc@10=1 근거=1.0 거절=False 24.5초 (경과 15.0분)
+{"run_id": "r_20261212_011951_83c91f34f9b2", "kind": "eval", "status": "ok", "total_ms": 40435}
+	[33/38] G405 multi doc@10=1 근거=1.0 거절=False 40.4초 (경과 15.7분)
+{"run_id": "r_20261212_012031_f3b3e2edee4f", "kind": "eval", "status": "ok", "total_ms": 20484}
+	[34/38] G406 multi doc@10=1 근거=1.0 거절=False 20.5초 (경과 16.1분)
+{"run_id": "r_20261212_012052_99e412e5e79d", "kind": "eval", "status": "ok", "total_ms": 51094}
+	[35/38] G407 reasoning doc@10=1 근거=0.0 거절=False 51.1초 (경과 16.9분)
+{"run_id": "r_20261212_012143_1d95f61ed6e3", "kind": "eval", "status": "ok", "total_ms": 38909}
+	[36/38] G408 reasoning doc@10=0 근거=0.5 거절=False 38.9초 (경과 17.6분)
+{"run_id": "r_20261212_012222_48a06635183c", "kind": "eval", "status": "ok", "total_ms": 11137}
+	[37/38] G409 unanswerable doc@10=None 근거=None 거절=True 11.1초 (경과 17.7분)
+{"run_id": "r_20261212_012233_399ac83e3e89", "kind": "eval", "status": "ok", "total_ms": 22228}
+	[38/38] G410 unanswerable doc@10=None 근거=None 거절=True 22.2초 (경과 18.1분)
+{
+  "name": "q4p2gov_1212",
+  "count": 38,
+  "errors": 0,
+  "doc_hit@10": 0.9696969696969697,
+  "mrr": 0.878066378066378,
+  "evidence@10": 0.5732323232323233,
+  "evidence_final": 0.5277777777777778,
+  "distractors@10": 1.8421052631578947,
+  "doc_recall@10": 0.9545454545454546,
+  "doc_recall_final": 0.9242424242424242,
+  "refused_answerable": 0.0,
+  "refused_unanswerable": 1.0,
+  "evidence_final.single": 0.7023809523809524,
+  "doc_recall@10.single": 1.0,
+  "evidence_final.multi": 0.4375,
+  "doc_recall@10.multi": 1.0,
+  "evidence_final.reasoning": 0.37121212121212116,
+  "doc_recall@10.reasoning": 0.8636363636363636,
+  "total_mean_s": 28.58802894736842,
+  "total_p90_s": 41.49572000000001,
+  "retrieve_mean_s": 0.5275157894736843,
+  "retrieve_p90_s": 0.7955099999999999,
+  "analyze_mean_s": 1.1799,
+  "analyze_p90_s": 1.4586400000000002,
+  "summarize_mean_s": 18.25175675675676,
+  "summarize_p90_s": 28.634199999999996,
+  "aggregate_mean_s": 0.9664108108108109,
+  "aggregate_p90_s": 3.6585999999999914,
+  "reason_mean_s": 2.023078947368421,
+  "reason_p90_s": 9.04099,
+  "replan_mean_s": 0.032675675675675676,
+  "replan_p90_s": 0.14293999999999998,
+  "generate_mean_s": 4.256857894736842,
+  "generate_p90_s": 6.597570000000001,
+  "jev_calls_mean": 23.894736842105264,
+  "qwen_calls_mean": 1.263157894736842,
+  "qwen_small_calls_mean": 3.3947368421052633,
+  "rounds_mean": 1.131578947368421,
+  "rounds_hist": {
+    "1": 33,
+    "2": 5
+  },
+  "sufficient_answerable": 0.75,
+  "calc_warnings": 4,
+  "conflicts": 2,
+  "route_hist": {
+    "complex": 37,
+    "simple": 1
+  },
+  "route_upgraded": 2,
+  "verify_fail": 6,
+  "verify_checked": 33,
+  "evidence_tokens_mean": 2370.6315789473683,
+  "tokens_in_mean": 3933.5526315789475,
+  "tokens_out_mean": 144.10526315789474,
+  "degraded": 0
+}

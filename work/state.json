@@ -1,0 +1,17 @@
+{
+  "state_version": 1,
+  "model": "/Volumes/데이터/model/qwen4-35b-a3b-ssd",
+  "data": "/Volumes/데이터/project/AgenticRAG/finetune/out-calc/train.jsonl",
+  "data_sha256": "20e5c257fb1a99d3a57fd66cf0845a72f3f1d423537c98a75e6967047ca3768d",
+  "seed": 42,
+  "limit": 0,
+  "system_prompt_mode": "config",
+  "system_prompt_sha256": "611ddc3f4e8aab17f2ca53bc3b3e53fed03210f8b0df2eec93f989dec193d5e2",
+  "sample_order_size": 914,
+  "done": 914,
+  "skipped": [],
+  "finished": true,
+  "elapsed_seconds": 3352.543138742447,
+  "saved_at": "2026-12-11 17:32:49",
+  "token_count": 2597184
+}
